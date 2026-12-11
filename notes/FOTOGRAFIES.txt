@@ -1,0 +1,16 @@
+Φωτογραφίες της δημόσιας σελίδας
+
+Οι δύο ενδεικτικές φωτογραφίες παρουσιάζουν διαφορετικούς χώρους. Τα αρχεία JPEG περιλαμβάνονται στο prototype/pictures.
+
+exterior.jpg
+Δημιουργός: Naturalist Boat
+Τίτλος: A brick library building with large windows framed by green trees
+Πηγή: https://unsplash.com/photos/brick-library-building-with-windows-C_UVOYPnAJ0
+
+interior.jpg
+Δημιουργός: Fer Troulik
+Τίτλος: Modern library interior with floor-to-ceiling bookshelves
+Πηγή: https://unsplash.com/photos/modern-library-interior-with-floor-to-ceiling-bookshelves-TQ8ICns1tgE
+
+Και οι δύο λήψεις διατίθενται με την άδεια Unsplash License: https://unsplash.com/license
+Οι εικόνες αποθηκεύτηκαν ως JPEG μικρότερου μεγέθους για ταχύτερη φόρτωση. Διατηρήθηκαν οι αρχικές αναλογίες και τα χρώματα.
